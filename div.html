@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #divOne {
+            color: blue;
+            padding: 50px;
+        }
+
+        #btn1 {
+            background-color: purple;
+        }
+    </style>
+</head>
+<body id="divOne">
+    <button id="btn1" onclick="nepaOn();">On light</button>
+    <button onclick="nepaOff();">Off light</button>
+    <button onclick="closeOn();">Close light</button>
+
+
+
+
+    <script type="text/javascript">
+        function nepaOn(){
+       let handle = document.getElementById("divOne");
+       handle.style.background="green";
+        handle.style.padding="50px";
+        //handle.innerHTML="Up nepa!!!";
+        handle.style.color="black";
+        }
+
+        function nepaOff(){
+       let handle = document.getElementById("divOne");
+       handle.style.background="yellow";
+        handle.style.padding="50px";
+        
+        //handle.innerHTML="Down nepa!!!";
+        handle.style.color="white ";
+    
+        }
+
+        function closeOn(){
+       let handle = document.getElementById("divOne");
+       handle.style.background="black";
+        handle.style.padding="50px";
+        handle.style.color="white ";
+        }
+    </script>
+</body>
+</html>

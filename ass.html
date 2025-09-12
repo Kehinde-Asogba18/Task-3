@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>home page</title>
+    </head>
+    <body>
+        <div id="ShowOutput"></div>
+        <input type="text" placeholder="Enter a value" id="formOne"/>
+        <button  id="one" onclick="show();">send</button>
+
+
+        <script type="text/javascript">
+           function show(){
+            let handle = document.getElementById("formOne");
+
+            let collect = handle.value;
+           handle.style.border ="2px solid " +collect; 
+            document.getElementById("ShowOutput").innerHTML = collect;
+
+            handle.value = "";
+            }
+        </script>
+    </body>
+</html>

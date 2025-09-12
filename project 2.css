@@ -1,0 +1,637 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.roboto {
+    font-family: "Roboto", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+.open-sans {
+    font-family: "Open Sans", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+#image {
+    background-image: url(thisisengineering-WDCE0T4khsE-unsplash.jpg);
+    width: 100%;
+    height: 575px;
+    background-position: center;
+    background-size: cover;
+}
+
+#overlay {
+    position: absolute;
+    width: 100%;
+    height: 75.4%;
+    background-color: rgb(0, 0, 0, .5);
+}
+
+#logParent {
+    display: flex;
+    width: 15%;
+    text-align: center;
+    margin-left: 60px;
+    justify-content: center;
+
+}
+
+#alihamParent {
+    display: flex;
+    flex-direction: column;
+}
+
+#alihamLog {
+  font-size: 100px;
+  font-weight: 200%;
+  color: orangered;
+}
+
+#aliham {
+    color: orangered;
+    font-size: 30px;
+    font-weight: bolder;
+    margin-top: 25px;
+}
+
+#engr {
+    color: white;
+    font-size: 20px;
+}
+
+#wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+#menu {
+    margin-top: 25px;
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 60px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    height: 40px;
+}
+
+#TextWrap {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+  height: 150px;
+  margin-top: 60px;
+  color: white;
+
+}
+
+#textOne {
+    font-size: 60px;
+}
+
+#textTwo {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+#button {
+    border: 1px solid rgb(27, 24, 24 .5);
+    background-color: rgb(243, 101, 49);
+    padding: 10px 30px;
+    margin-top: 30px;
+    border-radius: 3px;
+    border-style: none;
+    color: white;
+}
+
+#middlewrap {
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: #29272e;
+    color: white;
+    align-items: center;
+    text-align: center;
+}
+
+#wrapText {
+font-size: 30px;
+}
+
+#line {
+    background-color: orangered;
+    width: 100px;
+    height: 5px;
+    margin-bottom: 20px;
+}
+
+#textThree {
+    line-height: 27px;
+    margin: auto;
+    width: 60%;
+}
+
+#iconsWrap {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    padding: 20px 0px;
+}
+
+#iconOnewrap {
+    width: 20%;
+    height: auto;
+    background-color: #2f2e35;
+    padding: 20px 1%;
+    margin: 0 2.5%;
+}
+
+#icons {
+    font-size: 200%;
+    color: #deb887;
+    padding-bottom: 10px;
+}
+
+#ourText {
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    font-size: 150%;
+}
+
+#testimony {
+    width: 90%;
+    margin: 70px auto;
+    height: auto;
+}
+
+#testimonyWrap {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+
+#testifierOne {
+    line-height: 26px;
+    float: left;
+    padding: 0px 10px;
+    width: 33.33%;
+    height: auto;
+}
+
+#tOne {
+    margin: 20px 0;
+}
+
+
+#tName {
+    font-size: 110%;
+    text-align: center;
+}
+
+#tPosition {
+    color: #9a9e9a;
+    margin: 5px 0;
+    text-align: center;
+}
+
+#tCompany {
+    text-align: center;
+}
+
+#quote {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    margin: auto;
+}
+
+#quoteIcon {
+    font-size: 80px;
+    color: #9a9e9a;
+}
+
+#imageOne {
+    background-image: url(spacejoy-c0JoR_-2x3E-unsplash.jpg);
+    width: 100%;
+    height: 600px;
+    background-position: bottom;
+    background-size: cover;
+    position: relative;
+    color: white;
+    
+}
+
+#imageOverlay {
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0, .6);
+    position: relative;
+    
+}
+
+#professionals {
+    width: 100%;
+    height: auto;
+    font-size: 150%;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+#lineTwo {
+    width: 100px;
+    height: 4px;
+    background-color: orangered;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+#message {
+    width: 63%;
+    margin: auto;
+    line-height: 27px;
+    height: auto;
+}
+
+#w {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px;
+}
+
+#projectWrap {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: 50px auto;
+    height: auto;
+}
+
+#pNo {
+    font-size: 50px;
+    color: orangered;
+
+}
+
+#pTit {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+#innerOne {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+
+}
+
+#divider {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    margin: 30px;
+    gap: 20px;
+    margin-left: auto;
+}
+
+#firstWrap {
+    padding: 20px;
+    width: 22%;
+}
+
+#secondWrap {
+    padding: 20px;
+    width: 20%;
+}
+
+#thirdWrap {
+    width: 25%;
+    padding: 20px;
+}
+
+#fourthWrap {
+    width: 25%;
+    padding: 20px;
+}
+
+#downParent {
+    background-color: #2f2e35;
+
+}
+
+#downWrapper {
+    width: 90%;
+    padding: 20px 5%;
+    display: flex;
+    background-color: #2f2e35;
+}
+
+#com {
+    font-size: 25px;
+    color: white;
+}
+
+#dText {
+    margin: 10px;
+    color: white;
+}
+
+#menuWrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 150px;
+    color: white;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+#logParen {
+    margin-left: 0;
+    display: flex;
+    width: 50%;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#secondWrap {
+    width: 25%;
+}
+
+#iWrap {
+    display: flex;
+    padding: 5px 0;
+    gap: 20px;
+}
+
+#iOne {
+    color: white;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+#thirdWrap {
+    width: 25%;
+}
+
+#form {
+    display: flex;
+   margin: 20px 0;
+}
+
+#inputOne {
+    padding: 10px;
+}
+
+#inputTwo {
+
+    width: 25%;
+    padding: 10px;
+    background-color:rgb(248, 101, 48);
+    border-style: none;
+}
+
+#fText {
+    font-size: 90%;
+    color: white;
+}
+
+#lin {
+    font-size: 30px;
+    color: white;
+}
+
+#numOne {
+    color: white;
+}
+
+#imageS {
+    background-image: url(thisisengineering-WDCE0T4khsE-unsplash.jpg);
+    width: 100%;
+    height: 260px;
+    background-position: center;
+    background-size: cover;
+}
+
+#overlayS {
+    position: absolute;
+    width: 100%;
+    height: 35%;
+    background-color: rgb(0, 0, 0, .5);
+}
+
+#bigText {
+    width: 30%;
+    text-align: center;
+    font-size: 250%;
+    font-weight: bold;
+    color: white;
+    padding: 30px;
+}
+
+#sWrap {
+    width: 90%;
+    margin: auto;
+    height: auto;
+}
+#sParent {
+    width: 100%;
+    display: flex;
+    height: auto;
+    justify-content: space-around;
+    padding: 50px 0;
+    border-bottom: 2px solid #eee;
+}
+
+#sImg {
+    background-image: url(thisisengineering-WDCE0T4khsE-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#sBody {
+line-height: 30px;
+}
+
+#sText {
+    width: 50%;
+
+}
+
+#sDetail {
+    font-size: 200%;
+    margin-bottom: 20px;
+}
+
+ul li {
+    list-style: circle;
+}
+
+#sRenovate {
+    background-image: url(redd-francisco-5U_28ojjgms-unsplash.jpg);
+        width: 40%;
+        background-size: cover;
+        height: 400px;
+}
+
+#imgBuilding {
+        background-image: url(nastuh-abootalebi-ZtC4_rPCRXA-unsplash.jpg);
+        width: 40%;
+        background-size: cover;
+        height: 400px;
+        float: left;
+}
+
+#imgEngineer {
+    background-image: url(israel-andrade-YI_9SivVt_s-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#imgConsult {
+    background-image: url(image/campaign-creators-gMsnXqILjp4-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#imgProf {
+    background-image: url(ergonofis-Yt-xvKkXtCc-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#imgProject {
+    background-image: url(image/cdc-aMIiBe1Lnno-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#imgFacility {
+    background-image: url(eden-constantino-iJg1YzsEfqo-unsplash.jpg);
+    width: 40%;
+    background-size: cover;
+    height: 400px;
+    float: left;
+}
+
+#footer {
+    width: 100%;
+    text-align: center;
+    background-color: #1d1b21;
+    color: white;
+    padding: 20px 0;
+}
+
+#menu #home a {
+    text-decoration: none;
+    color: white;
+}
+
+#menu #service a {
+    text-decoration: none;
+    color: white;
+}
+#menu #about a {
+    text-decoration: none;
+    color: white;
+}
+
+#menuWrap #home a {
+    text-decoration: none;
+    color: white;
+}
+
+#menuWrap #service a {
+    text-decoration: none;
+    color: white;
+}
+
+#menuWrap #about a {
+    text-decoration: none;
+    color: white;
+}
+
+#menu #service :hover {
+    color: #deb887;
+}
+
+#menu :hover {
+    color: #deb887;
+}
+
+#menu #home :hover {
+    color: #deb887;
+}
+
+#menu #about :hover {
+    color: #deb887;
+}
+
+#allPagebody {
+    width: 100%;
+    padding: 50px 0%;
+}
+
+#pageWrap {
+    width: 90%;
+    margin: auto;
+    line-height: 25px;
+}
+
+#aboutPage {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#vision, #mission, #value {
+    font-size: 150%;
+    margin-bottom: 20px;
+}
+
+#visionBody, #missionBody {
+    line-height: 27px;
+}
+
+#visionWrap, #missionWrap {
+    margin: 30px 0;
+    padding: 20px ;
+    background-color: #eee;
+}
+
+#aboutPage ul {
+    margin: 20px;
+    padding: 20px;
+    list-style-type: circle;
+    line-height: 40px;
+}

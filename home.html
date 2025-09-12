@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>home page</title>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-color: hsl(114, 32%, 87%);
+            }
+
+            #container{
+                display: flex;
+                width: 100%;
+            }
+
+            #logo {
+                font-size: 20px;
+                font-weight: bolder;
+                margin: 5px;
+                width: 20%;
+            }
+
+            #menu{
+                display: flex;
+                margin-left: 200px;
+                margin-right: 300px;
+                margin-top: 5px;
+                justify-content: center;
+                width: 40%;
+            }
+
+            #about{
+              margin-right: 30px;
+            }
+
+            #train{
+                margin-right: 30px;
+            }
+
+            #test{
+                margin-right: 30px;
+            }
+
+            #join{
+                border: 1px solid black;
+                border-radius: 30px;
+                padding: 10px;
+                padding-left: 25px;
+                padding-right: 25px;
+                margin-top: 5px;
+                width: 10%;
+                margin-right: 10px;
+            }
+
+            #text {
+                width: 100%;
+                text-align: center;
+                margin-top: 40px;
+                font-weight: bold;
+                font-size: small;
+            }
+
+            #textTwo {
+                width: 100%;
+                text-align: center;
+                font-weight: bolder;
+                font-size: 400%;
+                margin-top: 5px; 
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+
+            #imageSection {
+                width: 97%;
+                height: 500px;
+                background-image: url(IMG_E9466.JPG);
+                margin-left: 20px;
+                border-radius: 30px;
+                background-size: cover;
+                background-position: bottom;
+            }
+
+            #textSection{
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                padding-top: 150px;
+                font-weight: bold;
+                font-size: 100px;
+                color: white;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+
+            #sectionTwo {
+                margin-left: 20px;
+                margin-top: 60px;
+                font-size: 18px;
+                color: white;
+                padding: auto;
+            }
+
+            #textWrap {
+                width: 100%;
+                height: auto;
+                font-weight: bold;
+                font-size: 25px;
+                text-align: center;
+                margin-top: 80px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+
+            #four {
+                text-align: end;
+                margin-right: 20px;
+                margin-bottom: 100px;
+            }
+
+          #wrapTwo {
+            width: 100%;
+            text-align: center;
+            height: auto;
+            margin-top: 30px;
+          }
+
+          #joinTwo {
+            border: 1px solid black;
+            text-align: center;
+            padding: 8px;
+            width: 10%;
+            border-radius: 40px;
+            margin-top: 30px;
+          }
+
+          #wrapper {
+            display: flex;
+            width: 97%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            justify-content: space-between;
+            margin-top: 30px;
+          }
+
+         #trainingSec {
+            margin-left: 10px;
+         }
+          
+         #imageOne {
+            background-image: url(IMG_E9466.JPG);
+            width: 97%;
+            height: 300px;
+            margin-left: 20px;
+            border-radius: 30px;
+            background-size: cover;
+            margin-top: 30px;
+         }
+
+         #perText{
+            font-weight: bold;
+            font-size: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: white;
+            margin-left: 10px;
+            padding-top: 15%;
+         }
+
+         #imageTwo {
+            background-image: url(IMG_E9466.JPG);
+            width: 97%;
+            height: 300px;
+            margin-left: 20px;
+            border-radius: 30px;
+            background-size: cover;
+            margin-top: 30px;
+            background-position: center;
+         }
+
+         #perTexttwo {
+            font-weight: bold;
+            font-size: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: white;
+            margin-left: 10px;
+            padding-top: 15%;
+         }
+
+         #imageThree {
+            background-image: url(IMG_E9466.JPG);
+            width: 97%;
+            height: 300px;
+            margin-left: 20px;
+            border-radius: 30px;
+            background-size: cover;
+            margin-top: 30px;
+            background-position: bottom;
+         }
+
+         #perTextthree {
+            font-weight: bold;
+            font-size: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: white;
+            margin-left: 10px;
+            padding-top: 15%
+         }
+
+         #club {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            font-size: 20px;
+            margin-left: 20px;
+            margin-top: 30px;
+         }
+
+         #one, #two, #three {
+            font-weight: bold;
+            margin-left: 20px;
+            font-size: 50px;
+         }
+
+         #one {
+            margin-top: 30px;
+            border-bottom: 1px solid black;
+         }
+
+         #two {
+            border-bottom: 1px solid black;
+         }
+
+         #bottomContainer {
+            background-color: black;
+            width: 100%;
+            height: 630px;
+            margin-top: 30px;
+         }
+
+         #bottomParent {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+         }
+
+         #sign {
+            color: white;
+            font-size: 500%;
+            padding-top: 30px;
+         }
+
+         #your {
+            font-size: 60px;
+            font-weight: bold;
+            color: white;
+            padding-top: 10%;
+         }
+
+         #wrapThree{
+            color: white;
+            font-size: small;
+         }
+
+         #joinThree {
+            border: 1px solid white;
+            color: white;
+            text-align: center;
+            border-radius: 40px;
+            padding: 8px;
+            width: 10%;
+            font-size: 20px;
+            margin-top: 20px;
+            margin-bottom: 60px;
+         }
+
+         #footerParent {
+            width: 95%;
+        display: flex;
+        color: white;
+        justify-content:space-between;
+        text-align: center;
+        height: 10px;
+         }
+
+         #footerOne {
+            background-color: hsl(0, 6%, 16%);
+            width: 20%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            padding: 4px;
+            margin-left: 30px;
+         }
+
+         #footerTwo {
+            background-color: hsl(0, 6%, 16%);
+            width: 20%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            padding: 4px;
+         }
+
+         #footerThree {
+            background-color: hsl(0, 6%, 16%);
+            width: 20%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            padding: 4px;
+         }
+
+         #footerFour {
+            background-color: hsl(0, 6%, 16%);
+            width: 20%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+            padding: 8px;
+         }
+
+         #bigWrapper {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+         }
+
+        </style>
+    </head>
+    <body>
+    <div id="container">
+    <div id="logo">ZONIXX</div>
+    <div id="menu">
+        <div id="about">About</div>
+        <div id="train">Trainings</div>
+        <div id="test">Testimonials</div>
+        <div id="contact">Contacts</div>
+    </div>
+    <div id="join">JOIN TODAY</div>
+</div>
+ <div id="text">ACHIEVE YOUR FITNESS GOALS</div>
+        <div id="textTwo">FIND YOUR <br> STRENGTH</div>
+    <div id="imageSection">
+        <div id="textSection">INSIDE <br> AND OUT.</div>
+        <div id="sectionTwo">
+            <div>We are dedicated to helping you achieve your fitness <br> goals and improve your overall health and well-being.</div>  
+        </div>
+    </div>
+    <div id="bigWrapper">
+    <div id="textWrap">FITNESS SHOULD BE <br> ACCESSIBLE TO EVERYONE.</div>
+    <div id="wrapTwo">
+        Whether you're a seasoned athlete or just starting out,we have a <br> variety of equipment and classes to suit your needs. Our cardio <br> machines,weight lifting equipment,and functional training areas <br> provide a comprehensive workout experience.
+    </div>
+    <div id="joinTwo">JOIN TODAY</div>
+    </div>
+    <div id="wrapper">
+        <div id="trainingSec" >TRAININGS</div>
+        <div id="see" >SEE ALL</div>
+    </div>
+    <div id="imageOne">
+        <div id="perText">PERSONAL TRAINING</div>
+    </div>
+    <div id="imageTwo">
+        <div id="perTexttwo">GROUP FITNESS CLASSES</div>
+    </div>
+    <div id="imageThree">
+        <div id="perTextthree">FUNCTIONAL TRAINING</div>
+    </div>
+  <div id="club" >THE CLUB</div>
+  <div id="one">BASIC</div>
+  <div id="two">PREMIUM</div>
+  <div id="three">ELITE</div>
+  <div id="bottomContainer">
+    <div id="bottomParent">
+        <div id="sign">+</div>
+    <div id="your">YOUR BODY IS <br> YOUR TEMPLE</div>
+    <div id="wrapThree">
+        Whether you're a seasoned athlete or just starting out,we have a <br> variety of equipment and classes to suit your needs. Our cardio <br> machines,weight lifting equipment,and functional training areas <br> provide a comprehensive workout experience.
+    </div>
+    <div id="joinThree">JOIN TODAY</div>
+    </div>
+    <div id="footerParent">
+        <div id="footerOne">who are you</div>
+        <div id="footerTwo">what are you</div>
+        <div id="footerThree">where are you</div>
+        <div id="footerFour"> very wrong</div>
+      </div>
+  </div>
+  
+    </body>
+</html>

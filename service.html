@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>plane brand</title>
+        <link rel="stylesheet" type="text/css" href="fontawesome/css/all.css">
+        <style>
+            body {
+                margin: 0;
+                height: auto; 
+            }
+
+            #image {
+                background-image: url(pexels-reto-burkler-640438-1443894.jpg);
+                height: auto;
+                width: 100%;
+                background-position: center;
+                background-size: cover;
+            }
+            #container {
+                display: flex;
+                width: 100%;
+                justify-content: space-around;
+                padding-top: 10px;
+            }
+            #travel {
+                width: 15%;
+                text-align: center;
+                padding: 10px;
+                color: whitesmoke;
+                font-weight: 700;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-size: 20px;
+            }
+
+            #home {
+             display: flex;
+             gap: 10px;
+            }
+
+            #navText {
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                width: 40%;
+                cursor: pointer;
+                
+                border: 1px solid black;
+                background-color: hsl(240, 54%, 36%);
+                border-radius: 40px;
+               color: white;
+            }
+
+            #bookNow {
+                border: 1px solid gray;
+                border-radius: 40px;
+              padding: 10px;
+                align-content: center;
+                display: flex;
+                justify-content: center;
+                width: 10%;
+                color: black;
+                background-color: gainsboro;
+            }
+            #textOne {
+                width: 100%;
+                text-align: center;
+                font-size: 40px;
+                font-family: sans-serif;
+                font-weight: 700;
+                letter-spacing: 0.7px;
+                align-items: center;
+                padding-top: 15%;
+            }
+
+            #textWrap {display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+                height: 500px;
+                align-items: center;
+            }
+
+            #textTwo {
+                font-size: xx-large;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-weight: lighter;
+            }
+
+            #textThree {
+                font-size: smaller;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-weight: lighter;
+                margin-bottom: 0;
+            }
+
+
+
+            #borderWrap {
+                display: flex;
+                width: 100%;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            #borderOne {
+          border: 1px solid whitesmoke;
+          border-radius: 40px;
+          padding: 10px;
+          background-color: beige;
+          width: 10%;
+          text-align: center;
+            }
+
+            #borderTwo {
+                border: 1px solid whitesmoke;
+          border-radius: 40px;
+          padding: 10px;
+          background-color: rgb(82, 143, 82);
+          width: 8%;
+          text-align: center;
+            }
+
+            #lastParent {
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+                width: 90%;
+            }
+
+            #parentOne {
+                border: 1px solid whitesmoke;
+                width: 20%;
+                border-radius: 20px;
+                letter-spacing: 0.9px;
+                background-color: rgb(255, 225, 225, .5);
+                height: 180px;
+            }
+
+            #logOne {
+                width: 15%;
+                height: 40px;
+                background-color: rgb(194, 188, 180);
+                margin-bottom: 15px;
+                margin-left: 10px;
+                margin-top: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 10px;
+            }
+
+            #calender {
+                font-size: large;
+            }
+
+            #logTwo {
+                margin-left: 10px;
+                font-weight: bold;
+                font-size: larger;
+                margin-bottom: 15px;
+            }
+
+            #logThree {
+                margin-left: 10px;
+                margin-bottom: 5px;
+            }
+
+            #parentTwo{
+                border: 1px solid whitesmoke;
+                width: 20%;
+                border-radius: 20px;
+                letter-spacing: 0.9px;
+                background-color: rgb(255, 225, 225, .5);
+                height: 180px;
+            }
+
+            #logFour {
+                width: 15%;
+                height: 40px;
+                background-color: rgb(194, 188, 180);
+                margin-bottom: 15px;
+                margin-left: 10px;
+                margin-top: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 10px;
+            }
+
+            #plane {
+                font-size: large;
+            }
+
+            #logFive {
+                margin-left: 10px;
+                font-weight: bold;
+                font-size: larger;
+                margin-bottom: 15px;
+            }
+
+            #logSix {
+                margin-left: 10px;
+                margin-bottom: 5px;
+            }
+
+            #parentThree{
+                border: 1px solid whitesmoke;
+                width: 20%;
+                border-radius: 20px;
+                letter-spacing: 0.9px;
+                background-color: rgb(255, 225, 225, .5);
+                height: 180px;
+            }
+
+            #logSeven {
+                width: 15%;
+                height: 40px;
+                background-color: rgb(194, 188, 180);
+                margin-bottom: 15px;
+                margin-left: 10px;
+                margin-top: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 10px;
+            }
+
+            #note {
+                font-size: large;
+            }
+
+            #logEight {
+                margin-left: 10px;
+                font-weight: bold;
+                font-size: larger;
+                margin-bottom: 15px;
+            }
+
+            #logNine {
+                margin-left: 10px;
+                margin-bottom: 5px;
+            }
+
+            #parentFour{
+                border: 1px solid whitesmoke;
+                width: 20%;
+                border-radius: 20px;
+                letter-spacing: 0.9px;
+                background-color: rgb(255, 225, 225, .5);
+                height: 180px;
+            }
+
+            #logTen {
+                width: 15%;
+                height: 40px;
+                background-color: rgb(194, 188, 180);
+                margin-bottom: 15px;
+                margin-left: 10px;
+                margin-top: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 10px;
+            }
+
+            #calender {
+                font-size: large;
+            }
+
+            #logEleven {
+                margin-left: 10px;
+                font-weight: bold;
+                font-size: larger;
+                margin-bottom: 15px;
+            }
+
+            #logTwelve {
+                margin-left: 10px;
+                margin-bottom: 5px;
+            }
+        </style>
+    </head>
+    <body>
+
+    <div id="image">
+    <div id="container">
+        <div id="travel">Travensa</div>
+        <div id="navText">
+            
+            <div id="home"> Home 
+                <div id="fuck"><i class="fa-solid fa-car"></i></div>
+            </div>
+            <div id="about">About us </div>
+            <div id="des">Destination </div>
+            <div id="faq">FAQ </div>
+     </div>
+     <div id="bookNow">
+   <div id="book">Book Now</div>
+     </div>
+     </div>
+     <div id="textWrap">
+    <div id="textOne">Seamless Travel, Expertly curated</div>
+    <div id="textTwo">for unforgettable journeys</div>
+    <div id="textThree">find the perfect tour packages, guided by experts, with seamless booking</div>
+    <div id="and">and premium experiences.</div>
+    <div id="borderWrap">
+        <button id="borderOne">Check tour packages</button>
+        <button id="borderTwo">learn more</button>
+    </div>
+</div>
+<div id="lastParent">
+    <div id="parentOne">
+<div id="logOne">
+    <i class="fa-regular fa-calendar-plus" id="calender"></i>
+</div>
+<div id="logTwo">Effortless Booking</div>
+<div id="logThree">plan your next adventure in just a <br> few clicks with our user-friendly <br>booking system</div>
+    </div>
+    <div id="parentTwo">
+        <div id="logFour">
+            <i class="fa-solid fa-plane-departure" id="plane"></i>
+        </div>
+        <div id="logFive">Effortless Booking</div>
+        <div id="logSix">plan your next adventure in just a <br> few clicks with our user-friendly <br>booking system</div>
+            </div>
+            <div id="parentThree">
+                <div id="logSeven">
+                    <i class="fa-solid fa-notes-medical" id="note"></i>
+                </div>
+                <div id="logEight">Effortless Booking</div>
+                <div id="logNine">plan your next adventure in just a <br> few clicks with our user-friendly <br>booking system</div>
+                    </div>
+                    <div id="parentFour">
+                        <div id="logTen">
+                            <i class="fa-solid fa-chess" id="calender"></i>
+                        </div>
+                        <div id="logEleven">Effortless Booking</div>
+                        <div id="logTwelve">plan your next adventure in just a <br> few clicks with our user-friendly <br>booking system</div>
+                            </div>
+</div>
+</div>
+
+
+
+
+
+
+    </body>
+</html>

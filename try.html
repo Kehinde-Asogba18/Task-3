@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #four {
+            justify-self: center;
+            width: 25%;
+            height: 300px;
+            border-radius: 50%;
+        }
+        #wrap {
+            justify-items: center;
+            margin-top: 10%;
+            justify-self: center;
+            align-items: center;
+            background-color: black;
+            height: 200px;
+            width: 10%;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: column;
+        }
+
+        #one {
+            background-color: red;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+
+        #two {
+            background-color: yellow;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+
+        #three {
+            background-color: green;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+<div id="four"></div>
+    <div id="wrap">
+    <div id="one" onclick="red();"></div>
+    <div id="two" onclick="yellow();"></div>
+    <div id="three" onclick="green();"></div>
+    </div>
+
+    <script type="text/javascript">
+         function red(){
+       let handle = document.getElementById("four");
+       handle.style.background="red";
+        }
+
+        function yellow(){
+       let handle = document.getElementById("four");
+       handle.style.background="yellow";
+        }
+
+        function green(){
+       let handle = document.getElementById("four");
+       handle.style.background="green";
+        }
+    </script>
+</body>
+</html>

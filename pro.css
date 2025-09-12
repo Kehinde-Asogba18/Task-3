@@ -1,0 +1,64 @@
+#image {
+    background-position: center;
+    background-image: url(landscape/three.jpeg);
+    background-size: cover;
+    height: 700px;
+    width: 98%;
+    border-radius: 10px;
+}
+
+#wrapper {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    padding: 30px;
+}
+
+#menuWrap {
+    display: flex;
+    width: 20%;
+    justify-content: space-between;
+}
+
+#logWrap {
+    display: flex;
+    gap: 3px;
+}
+
+#conWrap {
+    border: 1px solid black;
+    padding: 5px 10px;
+    border-radius: 40px;
+    background-color: black;
+}
+
+#textWrap {
+    font-size: 70px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    padding-top: 100px;
+}
+
+#t2 {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    padding-top: 30px;
+    font-size: 16px;
+}
+
+#start {
+    text-align: center;
+    border: ipx solid white;
+    background-color: orangered;
+    padding: 10px;
+    border-radius: 40px;
+    color: white;
+}
+
+#sWrap {
+    justify-items: center;
+    padding-top: 30px;
+}

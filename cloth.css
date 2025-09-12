@@ -1,0 +1,166 @@
+#header {
+    display: flex;
+    width: 97%;
+    height: 90px;
+    border-radius: 30px;
+    background-color: rgba(238, 236, 236, 0.801);
+    justify-items: center;
+    align-items: center;
+    justify-content: space-between;
+    margin: 3px;
+    padding: 20px;
+}
+
+#logoWrap {
+    border: 1px solid black;
+    border-radius: 50px;
+    padding: 8px;
+    color: white;
+    background-color: black;
+    margin-left: 10px;
+}
+
+#menuWrap {
+    display: flex;
+    width: 30%;
+    background-color: rgb(212, 212, 212);
+    justify-content: space-around;
+    height: 55px;
+    border-radius: 40px;
+    align-items: center;
+    color: white;
+}
+
+#m1 {
+    border: 1px solid white;
+    padding: 7px 10px;
+    border-radius: 40px;
+    font-size: 15px;
+    background-color: aliceblue;
+    color: black;
+}
+
+#m2 {
+    color: black;
+}
+
+#signWrap {
+    display: flex;
+    justify-content: space-around;
+    width: 13%;
+    
+}
+
+#login {
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+#midWrap{
+    width: 97%;
+    height: 300px;
+    border-radius: 30px;
+    background-color: rgba(238, 236, 236, 0.801);
+    padding: 20px;
+}
+
+#iWrap {
+    display: flex;
+    width: 55%;
+    justify-content: space-around;
+}
+
+
+#i1 {
+    background-image: url(clothes/6d695409-63a0-4897-8bd7-7079f24cefdc.jpeg);
+    height: 70px;
+    background-position: top;
+    width: 18%;
+    border-radius: 40px;
+    background-size: cover;
+}
+
+#t1 {
+    font-size: 70px;
+}
+
+#icon {
+    display: flex;
+    width: 97%;
+    padding: 20px;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#sWrap {
+    display: flex;
+}
+
+#equal {
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+#scroll {
+    border: 1px solid black;
+    border-radius: 40px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+#lastWrap {
+    width: 97%;
+    padding: 20px;
+    height: 450px;
+    background-color: black;
+    border-radius: 30px;
+    margin-top: 3px;
+}
+
+#imageWrap {
+    display: flex;
+    width: 95%;
+    justify-content: space-around;
+    border-radius: 30px;
+}
+
+#image1 {
+    background-image: url(clothes/17170042324758440.jpeg);
+    background-size: cover;
+    height: 400px;
+    background-position: center;
+    width: 21%;
+    border-radius: 10px;
+}
+
+#image2 {
+    background-image: url(clothes/7b86f40b-c9aa-4c83-88df-a57c67f40c4d.jpeg);
+    background-size: cover;
+    height: 400px;
+    background-position: center;
+    width: 21%;
+    border-radius: 10px;
+}
+
+#image3 {
+    background-image: url(clothes/afd9aa55-b6c3-4e12-ae7a-6c8d614d546d.jpeg);
+        background-size: cover;
+    height: 400px;
+    background-position: center;
+    width: 21%;
+    border-radius: 10px;
+}
+
+#image4 {
+    background-image: url(clothes/….jpeg);
+        background-size: cover;
+    height: 400px;
+    background-position: center;
+    width: 21%;
+    border-radius: 10px;
+}
